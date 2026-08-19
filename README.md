@@ -1,17 +1,39 @@
-# React + TypeScript + Vite
+# Gaia Catalog
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Catálogo web de Gaia Joyas: una tienda de joyas artesanales en plata 925, construida con React, TypeScript y Vite.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [React 19](https://react.dev/) + [React Router](https://reactrouter.com/) para el routing
+- [TypeScript](https://www.typescriptlang.org/)
+- [Vite](https://vite.dev/) como bundler y dev server
+- [Tailwind CSS](https://tailwindcss.com/) para estilos
+- [Zustand](https://zustand-demo.pmnd.rs/) para el estado del carrito
+- [Oxlint](https://oxc.rs) para linting
 
-## React Compiler
+## Desarrollo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+## Scripts disponibles
+
+- `npm run dev` — levanta el servidor de desarrollo con HMR
+- `npm run build` — chequea tipos y genera el build de producción
+- `npm run lint` — corre Oxlint sobre el proyecto
+- `npm run preview` — sirve localmente el build de producción
+
+## Estructura
+
+- `src/pages` — páginas (Home, Catálogo)
+- `src/components` — componentes de UI (Navbar, Footer, ProductGrid, CartDrawer, etc.)
+- `src/store` — estado global (carrito) con Zustand
+- `src/data` — catálogo de productos
+- `src/types` — tipos compartidos
+
+## Expandiendo la configuración de Oxlint
 
 If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
 
