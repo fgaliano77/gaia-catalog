@@ -17,4 +17,4 @@ export interface CartItem {
   quantity: number
 }
 
-export type Category = 'Todos' | 'Anillos' | 'Aros' | 'Dijes' | 'Pulseras'
+export type Category = 'Todos' | 'Anillos' | 'Caravanas' | 'Dijes' | 'Pulseras'

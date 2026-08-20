@@ -50,7 +50,7 @@ export default function Hero() {
       <div className="border-t border-gray-200 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex overflow-x-auto gap-0 divide-x divide-gray-100">
-            {['Anillos', 'Pulseras', 'Cadenas', 'Aros', 'Conjuntos'].map((cat) => (
+            {['Anillos', 'Pulseras', 'Cadenas', 'Caravanas', 'Conjuntos'].map((cat) => (
               <Link
                 key={cat}
                 to={`/catalogo?categoria=${cat}`}

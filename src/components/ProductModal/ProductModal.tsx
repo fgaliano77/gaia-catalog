@@ -78,6 +78,7 @@ export default function ProductModal({ product, onClose }: Props) {
             </button>
             <p className="text-xs text-gray-400 tracking-wide">{product.material}</p>
             <h2 className="text-xl text-gray-900 font-light mt-1">{product.name}</h2>
+            <p className="text-xs text-gray-400 tracking-wide mt-1">Código: {product.sku}</p>
             <div className="flex items-center gap-2 mt-2">
               <span className="text-lg font-medium text-gray-900">
                 ${product.price.toLocaleString('es-UY')}

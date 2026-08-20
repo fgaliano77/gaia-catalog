@@ -21,7 +21,7 @@ export default function Footer() {
           <div className="space-y-4">
             <h3 className="text-xs tracking-[0.25em] uppercase text-gray-400">Categorías</h3>
             <ul className="space-y-2">
-              {['Anillos', 'Pulseras', 'Cadenas', 'Aros', 'Conjuntos'].map((cat) => (
+              {['Anillos', 'Pulseras', 'Cadenas', 'Caravanas', 'Conjuntos'].map((cat) => (
                 <li key={cat}>
                   <Link
                     to={`/catalogo?categoria=${cat}`}

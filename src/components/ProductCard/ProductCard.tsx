@@ -57,6 +57,7 @@ export default function ProductCard({ product, onOpen }: Props) {
       <div className="space-y-1">
         <p className="text-xs text-gray-400 tracking-wide">{product.material}</p>
         <h3 className="text-sm text-gray-900 font-normal">{product.name}</h3>
+        <p className="text-xs text-gray-400 tracking-wide">Código: {product.sku}</p>
         <div className="flex items-center gap-2">
           <span className="text-sm font-medium text-gray-900">
             ${product.price.toLocaleString('es-UY')}
