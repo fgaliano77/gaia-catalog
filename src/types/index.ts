@@ -6,6 +6,7 @@ export interface Product {
   price: number
   originalPrice?: number
   image: string
+  images?: string[]
   description: string
   material: string
   featured: boolean
@@ -16,4 +17,4 @@ export interface CartItem {
   quantity: number
 }
 
-export type Category = 'Todos' | 'Anillos' | 'Aros'
+export type Category = 'Todos' | 'Anillos' | 'Aros' | 'Dijes' | 'Pulseras'

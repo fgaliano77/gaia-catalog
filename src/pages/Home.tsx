@@ -1,11 +1,15 @@
+import { useState } from 'react'
 import Hero from '../components/Hero/Hero'
 import ProductCard from '../components/ProductCard/ProductCard'
+import ProductModal from '../components/ProductModal/ProductModal'
 import { products } from '../data/products'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
+import type { Product } from '../types'
 
 export default function Home() {
   const featured = products.filter((p) => p.featured)
+  const [selected, setSelected] = useState<Product | null>(null)
 
   return (
     <main>
@@ -28,9 +32,11 @@ export default function Home() {
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-10">
           {featured.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard key={product.id} product={product} onOpen={setSelected} />
           ))}
         </div>
+
+        <ProductModal product={selected} onClose={() => setSelected(null)} />
 
         <div className="mt-10 text-center sm:hidden">
           <Link

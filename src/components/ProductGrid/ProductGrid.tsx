@@ -1,12 +1,14 @@
 import { useState, useEffect } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import ProductCard from '../ProductCard/ProductCard'
+import ProductModal from '../ProductModal/ProductModal'
 import { products, categories } from '../../data/products'
-import type { Category } from '../../types'
+import type { Category, Product } from '../../types'
 
 export default function ProductGrid() {
   const [searchParams, setSearchParams] = useSearchParams()
   const [active, setActive] = useState<Category>('Todos')
+  const [selected, setSelected] = useState<Product | null>(null)
 
   useEffect(() => {
     const cat = searchParams.get('categoria') as Category | null
@@ -49,7 +51,7 @@ export default function ProductGrid() {
       {/* Grid */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-10">
         {filtered.map((product) => (
-          <ProductCard key={product.id} product={product} />
+          <ProductCard key={product.id} product={product} onOpen={setSelected} />
         ))}
       </div>
 
@@ -58,6 +60,8 @@ export default function ProductGrid() {
           No hay productos en esta categoría.
         </p>
       )}
+
+      <ProductModal product={selected} onClose={() => setSelected(null)} />
     </section>
   )
 }

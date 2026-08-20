@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { ShoppingBag, Menu, X } from 'lucide-react'
 import { useCartStore } from '../../store/cartStore'
 import { categories } from '../../data/products'
+import logoGaia from '../../assets/logo-gaia.png'
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -17,9 +18,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex-shrink-0">
-            <span className="text-2xl font-light tracking-[0.3em] uppercase text-gray-900">
-              Gaia
-            </span>
+            <img src={logoGaia} alt="Gaia Joyas" className="h-12 w-12 rounded-full bg-[#f8f6f3]" />
           </Link>
 
           {/* Desktop nav */}
